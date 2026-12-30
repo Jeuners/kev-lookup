@@ -1,0 +1,6 @@
+[Unit]
+Description=CISA-KEV-Feed aktualisieren (kev-lookup)
+
+[Service]
+Type=oneshot
+ExecStart=/home/jeuner/services/kev-lookup/kev-update.sh
