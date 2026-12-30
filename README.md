@@ -1,7 +1,7 @@
 # kev-lookup
 
 Lokaler Lookup-Dienst für den CISA-Katalog **Known Exploited Vulnerabilities (KEV)**,
-als Werkzeug für [ARTEX](../artex). Beantwortet die Frage „ist dieses Produkt / diese
+als Werkzeug für [ARTEX](https://artex.sh). Beantwortet die Frage „ist dieses Produkt / diese
 CVE aktuell *aktiv ausgenutzt*, und bis wann muss gepatcht werden?“.
 
 Bewusst **kein Vektor-Index**: KEV-Einträge sind kurze, strukturierte Felder
